@@ -52,6 +52,31 @@ find time. To kick things off, check out the first few projects below!
 
 ------------------------------------------------------------------------
 
+## Project 32: **How Carbon Became a Commodity — and Why a Credit Is Only as Real as the Proof Behind It**
+
+- Full blog post: Link
+
+- ***Summary:*** If you’ve ever seen a flight offer to “offset” your
+  seat, a product stamped “carbon neutral,” or a company promising “net
+  zero,” you’ve already brushed up against carbon markets — usually
+  without knowing what sits underneath. This piece builds the whole
+  picture from scratch: what a carbon credit really is, the two things
+  any credit can do (avoid a new emission, or remove carbon already in
+  the air), and the two very different kinds of market — voluntary
+  offsets bought by choice, and government cap-and-trade and taxes
+  backed by law. From a farmer in India turning crop waste into biochar
+  to a government capping a power plant, it follows who runs these
+  markets, who actually gets paid, and why so many credits turn out to
+  be worthless. The thread through all of it is trust: a credit is only
+  as good as the proof that the tonne behind it was really saved, which
+  is why verification — not the trees or the biochar — is the real
+  battleground. Along the way: how both voluntary and government markets
+  get gamed, the politics and lobbying that shape the rules, the new
+  strain AI data centres are putting on corporate climate pledges, and
+  why carbon pricing is only one of two levers, with cheap clean
+  technology and, ultimately, human will deciding whether any of it
+  works.
+
 ## Project 31: biteSizedVisual \#7: Reading Between the Rankings: India’s EV Shift, State by State in 6 Plots
 
 - Full blog post:

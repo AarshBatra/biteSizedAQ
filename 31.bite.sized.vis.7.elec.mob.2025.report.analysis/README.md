@@ -413,24 +413,9 @@ join other folks who follow biteSizedAQ.
 
 All original content on biteSizedAQ (text, code and graphic designs
 created by me) is shared under the Creative Commons Attribution 4.0
-International (CC BY 4.0) license, with the exception of the third-party
-data noted below. You are welcome to use this material in your reports
-or news stories. Please give appropriate credit and include a link back
-to the original work.
-
-**Third-party data.** The graphics and analysis in this post draw on the
-*India Electric Mobility Index (IEMI) 2025*, prepared by WRI India in
-partnership with NITI Aayog. The report, and the data and scores in it,
-belong to their authors and are not covered by this license. The
-graphics are shared under CC BY 4.0 as visual designs, but the IEMI data
-they display remains the property of its authors. If you reuse a
-graphic, keep the source line in the caption. If you want the underlying
-numbers or plan anything beyond quoting or illustrating, please go to
-the [original
-report](https://www.niti.gov.in/sites/default/files/2026-09/India-Electric-Mobility-Index-IEMI-2025.pdf)
-and follow the terms set by NITI Aayog and WRI India. This post is
-independent analysis and is not an official statement by either
-organisation.
+International (CC BY 4.0) license. You are welcome to use this material
+in your reports or news stories. Please give appropriate credit and
+include a link back to this original work.
 
 Every effort is made to ensure that only original or appropriately
 licensed material is shared. If any content has been included in error,
