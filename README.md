@@ -54,7 +54,8 @@ find time. To kick things off, check out the first few projects below!
 
 ## Project 32: **How Carbon Became a Commodity — and Why a Credit Is Only as Real as the Proof Behind It**
 
-- Full blog post: Link
+- Full blog post:
+  [Link](https://github.com/AarshBatra/biteSizedAQ/tree/main/32.carbon.markets.primer).
 
 - ***Summary:*** If you’ve ever seen a flight offer to “offset” your
   seat, a product stamped “carbon neutral,” or a company promising “net
